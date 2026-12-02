@@ -1,0 +1,12 @@
+{
+  "name": "restaurant-menu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev public --d1=DB --r2=IMAGES",
+    "db:init:local": "wrangler d1 execute menu-db --local --file=schema.sql",
+    "db:init:remote": "wrangler d1 execute menu-db --remote --file=schema.sql",
+    "test": "node --no-warnings test/api.test.mjs"
+  },
+  "devDependencies": { "wrangler": "^3.90.0" }
+}
